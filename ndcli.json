@@ -1,15 +1,15 @@
 {
-    "version": "1.54.0",
+    "version": "1.54.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.54.0/ndcli_1.54.0_windows_amd64.zip",
+            "url": "https://github.com/netdefense-io/ndcli-releases/releases/download/v1.54.1/ndcli_1.54.1_windows_amd64.zip",
             "bin": [
                 "ndcli.exe",
                 "netdefense-mcp.exe",
                 "netdefense.exe",
                 "netdefense-connect.exe"
             ],
-            "hash": "d951eef7863bbe12530ef5da4aa5f63e75168db4652089a544ec0c9e3ca82045"
+            "hash": "9fdd4b47dcb207e0ee37c4fd523252a8291a81bceb8e80d7286d3120848edbca"
         }
     },
     "homepage": "https://github.com/netdefense-io/NDCLI",
